@@ -2,6 +2,9 @@
 
 # 3x25A Phase Guard for Home Assistant
 
+Dit zelfstandige pakket blijft bruikbaar. De leidende versie van de gezamenlijke
+PV-bundel staat in [PV Energy Suite](https://github.com/dkwolf1/pv-energy-suite).
+
 Zelfstandige AppDaemon-app voor het bewaken en analyseren van een driefasige
 huisaansluiting. De app bewaakt primair de **stroom per fase** en publiceert de
 resultaten als één MQTT Discovery-device in Home Assistant.

@@ -2,6 +2,9 @@
 
 # 3x25A Phase Guard for Home Assistant
 
+This standalone package remains usable. The combined PV toolkit is maintained
+in [PV Energy Suite](https://github.com/dkwolf1/pv-energy-suite).
+
 An independent AppDaemon app that monitors and analyzes a three-phase household
 electrical connection. It primarily monitors **current per phase** and publishes
 the results as a single MQTT Discovery device in Home Assistant.
